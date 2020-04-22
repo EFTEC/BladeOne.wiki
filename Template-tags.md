@@ -1,55 +1,5 @@
 ## Template tags
 
-#### @inject('variable name', 'namespace')
-
-```html
-@inject('metric', 'App\Services\MetricsService')
-<div>
-    Monthly Revenue: {{ $metric->monthlyRevenue() }}.
-</div>
-```
-
-By default, BladeOne creates a new instance of the class `'variable name'` inside `'namespace'` with the parameterless constructor.
-
-To override the logic used to resolve injected classes, pass a function to `setInjectResolver`.
-
-
-Example with Symphony Dependency Injection.
-```php
-$containerBuilder = new ContainerBuilder();
-$loader = new XmlFileLoader($containerBuilder, new FileLocator(__DIR__));
-$loader->load('services.xml');
-
-$blade->setInjectResolver(function ($namespace, $variableName) use ($loader) {
-    return $loader->get($namespace);
-});
-```
-
-
-
-
-## Template
-
-### @compilestamp($format='')
-It shows the current date of the compiled template
-
-```html
-@compileStamp() // returns the current date and time as "Y-m-d H:i:s"
-@compileStamp('d') // returns the current date AND TIME AS "d" (day)
-```
-
-### @viewname($type='') 
-
-It shows the name of the template
-
-```html
-@viewname('compiled') // the full filename of the compiled file
-@viewname('template') // the full filename of the template
-@viewname('') // the name of the filename
-```
-
-
-
 ## Comments
 |Tag|Note|
 |---|---|
@@ -112,18 +62,7 @@ script1
 
 
 
-## @set
-```
-@set($variable=[value])
-```
-`@set($variable)` is equals to `@set($variable=$variable+1)`
-- `$variable` defines the variable to add. If not value is defined and it adds +1 to a variable.
-- value (option) define the value to use.
 
-### Service Inject
-|Tag|Note|
-|---|---|
-|@inject('metrics', 'App\Services\MetricsService')|Used for insert a Laravel Service|NOT SUPPORTED|
 
 ## Asset Management
 
@@ -200,12 +139,6 @@ $obj->setBaseUrl("https://www.example.com/urlbase/"); // with or without trail s
 ```
 > Security: Don't use the variables $SERVER['HTTP_HOST'] or $SERVER['SERVER_NAME'] unless the url is protected or the address is sanitized.
 
-### @use(namespace)
-It works exactly like the command "use" of PHP.  
-
-```
-@use(\namespace1\namespace2)
-```
 
 ### @resource
 
