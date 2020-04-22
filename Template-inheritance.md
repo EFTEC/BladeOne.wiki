@@ -17,3 +17,67 @@
 
 
 Note :(*) This feature is in the original documentation but it's not implemented either is it required. Maybe it's an obsolete feature.
+
+## Sub Views
+|Tag|Note|
+|---|---|
+|@include('folder.template')|Include a template|
+|@include('folder.template',['some' => 'data'])|Include a template with new variables|
+|@each('view.name', $array, 'variable')|Includes a template for each element of the array|
+Note: Templates called folder.template is equals to folder/template
+
+### @include
+It includes a template
+
+You could include a template as follow:
+```html
+<div>
+    @include('shared.errors')
+    <form>
+        <!-- Form Contents -->
+    </form>
+</div>
+```
+
+You could also pass parameters to the template
+```html
+@include('view.name', ['some' => 'data'])
+```
+### @includeif
+
+Additionally, if the template doesn't exist then it will fail. You could avoid it by using includeif
+```html
+@includeIf('view.name', ['some' => 'data'])
+```
+### @includefast
+
+`@Includefast` is similar to `@include`. However, it doesn't allow parameters because it merges the template in a big file (instead of relying on different files), so it must be fast at runtime by using more space on the hard disk versus less call to read a file.
+
+
+```html
+@includefast('view.name')
+```
+
+>This template runs at compile time, so it doesn't work with runtime features such as @if() @includefast() @endif()
+
+### aliasing include
+
+Laravel's blade allows to create aliasing include. Laravel calls this method "include()". However, PHP 5.x doesn't allow to use
+the name "include()" so in this library is called "**addInclude()**". 
+
+How it work?
+
+If your BladeOne includes are stored in a sub-directory, you may wish to alias them for easier access. For example, imagine a BladeOne include that is stored at views/includes/input.blade.php with the following content:
+
+📁 views/includes/input.blade.php
+
+    <input type="{{ $type ?? 'text' }}">
+
+You may use the include method to alias the include from includes.input to input. 
+
+    Blade->addInclude('includes.input', 'input');
+
+Once the include has been aliased, you may render it using the alias name as the Blade directive:
+
+    @input(['type' => 'email'])
+
