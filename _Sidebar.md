@@ -1,7 +1,7 @@
 * [BladeOne Manual](https://github.com/EFTEC/BladeOne/wiki/BladeOne-Manual)    
 * [Template tags (views)](https://github.com/EFTEC/BladeOne/wiki/Template-tags)    
     * [Template inheritance](https://github.com/EFTEC/BladeOne/wiki/Template-inheritance)      
-    * [Template variable](https://github.com/EFTEC/BladeOne/wiki/Template-variable)      
+    * [Template variables](https://github.com/EFTEC/BladeOne/wiki/Template-variables)      
     * [Template logic](https://github.com/EFTEC/BladeOne/wiki/Template-logic)    
     * [Template loop](https://github.com/EFTEC/BladeOne/wiki/Template-loop)    
 * [Methods of the class](https://github.com/EFTEC/BladeOne/wiki/Methods-of-the-class)   
