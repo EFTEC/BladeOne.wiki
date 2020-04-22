@@ -1,5 +1,3 @@
-Welcome to the BladeOne wiki!
-
 ## Usage
 
 ### Without composer's autoload.php
