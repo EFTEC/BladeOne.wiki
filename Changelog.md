@@ -1,5 +1,7 @@
 ## Version
 
+- 2020-04-24 3.41
+  *  updated BladeOneCache.php
 - 2020-04-22 3.40
   * Lots of cleanup. 
   * new method **getArgs**() (protected). It is used for named parameters.
