@@ -34,7 +34,8 @@ Where {{$variable}} is a template tag (there are many ones but you don't need to
 
 This code is compiled as follows.
 
-```html // /compiles/XXXXXXXXXXXXX.blade
+(/compiles/XXXXXXXXXXXXX.blade)   
+```html 
 <?php echo BladeOne::_e($consumer); ?>
 ```
 So the compiled code is simply vanilla PHP code.  By default, the compiled file is generated once when it is required, or you could generate each time or never, so it also optimizes the execution because we don't want to generate the file per each request.
