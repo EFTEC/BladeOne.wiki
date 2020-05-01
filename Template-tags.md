@@ -1,3 +1,44 @@
+# Basic
+
+Using a template layer means separating the project into two parts (3 specifically).
+
+* Our PHP code
+* Our View or template
+* The View compiled (it is generated automatically, so we do nothing)
+
+Our PHP code always is executed at first, and it calls the view.  So the flow is always PHP -> VIEW  
+
+Let's say our code has the variable $customer="John" and we want to show in the view.
+
+So, we could create the next code (in our PHP code)
+
+
+
+```php // page.php
+$blade=new BladeOne(); // our instance to blade
+echo $blade->run('folder.folder2.view',['consumer'=>$customer]);
+```
+It joins our code with the view. In this case, the view must exists in the next folder
+
+> /views/folder/folder2/view.blade.php (the prefix blade.php is mandatory)
+
+But how could we show the variable?.  Using **template tags**.  
+
+```html // /views/folder/folder2/view.blade.php
+{{$consumer}}
+```
+Where {{$variable}} is a template tag (there are many ones but you don't need to use all of them)   
+
+> In our PHP code, we write the next line: "['consumer'=>$customer]", it creates the template variable $consumer with the value of $customer.   Of course, both variables could have the same name.
+
+This code is compiled as follows.
+
+```html // /compiles/XXXXXXXXXXXXX.blade
+<?php echo BladeOne::_e($consumer); ?>
+```
+So the compiled code is simply vanilla PHP code.  By default, the compiled file is generated once when it is required, or you could generate each time or never, so it also optimizes the execution because we don't want to generate the file per each request.
+
+
 ## Template tags
 
 ## Basic
