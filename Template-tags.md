@@ -13,8 +13,8 @@ Let's say our code has the variable $customer="John" and we want to show in the 
 So, we could create the next code (in our PHP code)
 
 
-
-```php // page.php
+(page.php)  
+```php 
 $blade=new BladeOne(); // our instance to blade
 echo $blade->run('folder.folder2.view',['consumer'=>$customer]);
 ```
@@ -24,7 +24,8 @@ It joins our code with the view. In this case, the view must exists in the next 
 
 But how could we show the variable?.  Using **template tags**.  
 
-```html // /views/folder/folder2/view.blade.php
+(/views/folder/folder2/view.blade.php )  
+```html 
 {{$consumer}}
 ```
 Where {{$variable}} is a template tag (there are many ones but you don't need to use all of them)   
