@@ -1,10 +1,10 @@
 # Basic
 
-Using a template layer means separating the project into two parts (3 specifically).
+Using a template layer means separating the project into two parts (or 3 parts).
 
 * Our PHP code
 * Our View or template
-* The View compiled (it is generated automatically, so we do nothing)
+* The View compiled (it is generated automatically, so we do nothing but it is worth to know that it exists)
 
 Our PHP code always is executed at first, and it calls the view.  So the flow is always PHP -> VIEW  
 
