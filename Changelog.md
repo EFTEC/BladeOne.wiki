@@ -1,4 +1,6 @@
 ## Version
+- 2020-05-02 3.43
+  * parseArgs() (it is an internal function), now considers empty arguments. It is used by eftec/BladeOneHtml.    
 - 2020-04-25 3.41.1
   *  updated BladeOneCache.php
 - 2020-04-24 3.41
