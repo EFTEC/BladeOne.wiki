@@ -4,6 +4,7 @@
 |----------|-----------------|-------------------|---------------------|-------------|--------------------|
 | BladeOne | 1962ms          | 2024kb            | 263                 | 1917ms      | 2024kb             |
 | Twig     | 3734ms          | 2564kb            | 123                 | 3604ms      | 2327kb             |
+| PHP Raw  | 150ms           | 927kb             | 0                   | 150ms       | 927kb              |
 
 What was tested?.  It was tested two features (that are the most used):   It was tested with an array with 
 10k elements and tested many times.
@@ -49,6 +50,18 @@ BladeOne Template:
     @endforeach
 </ul>
 ```
+And it is PHP raw
+
+```php
+<ul>
+<?php 
+foreach($categories as $category) {  ?>
+<li><?php echo \htmlentities($category, ENT_QUOTES, 'UTF-8', false); ?></li>
+<?php } ?>
+</ul>
+```
+
+
 ## Compiled
 
 Twig compiled looks like:
