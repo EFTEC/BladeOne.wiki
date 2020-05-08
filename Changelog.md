@@ -1,4 +1,12 @@
 ## Version
+
+- 2020-05-08 3.44   
+   * **It is important:**  The tags {{ }} and @foreach are heavily optimized.
+   * {{$variable}} will fail if $variable is an array or object. Previously, it was turned into a json_encode.  Why it was changed?  Because it affected the performance.   Solution: You could use @json() or @dump()
+   * {{$variable}} used to generate a static call: static::e($variable). Now it calls \htmlentities() directly
+   * @foreach was also optimized.  
+   * The library was re-optimized. $this->phpTag and $this->phpTagEcho are used everywhere in the code.
+
 - 2020-05-02 3.43
   * parseArgs() (it is an internal function), now considers empty arguments. It is used by eftec/BladeOneHtml.    
 - 2020-04-25 3.41.1
