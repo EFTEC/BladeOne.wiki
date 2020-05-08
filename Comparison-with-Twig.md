@@ -141,5 +141,7 @@ While BladeOne compiled is :
 
 ## Conclusion.
 
-Twig allows more features than BladeOne, but it sacrifices the performance.  BladeOne generates practically vanilla code, while Twig generates a class.   While both libraries do the same but using a different strategy.
+Twig allows more features than BladeOne, but it sacrifices the performance.   
+BladeOne generates practically vanilla code, while Twig generates a class.    
+While both libraries do the same but they are using different strategies.    
 
