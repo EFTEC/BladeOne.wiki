@@ -18,11 +18,13 @@ What was tested?.  It was tested two features (that are the most used):   It was
 Twig ran with auto_reload=false;  
 BladeOne ran with BladeOne::MODE_AUTO;   
 
-> Note: In my testing machine, I can run 150 concurrents calls in less than a second.
+> Note: In my testing machine, I can run 150 concurrents calls in less than a second, so commonly the performance is acceptable for both cases.
 
 > What is the overhead first time?: It is the comparison between the call to the code and the execution of the code.  In theory, the Time - overhead time = Time of PHP vanilla code.  It is only for reference because both libraries generate different PHP code.
 
 ## Templates of the example
+
+In the example, the code was repeated many times, it also added some long HTML. Here it is the resumed version:
 
 Twig Template:
 
@@ -139,5 +141,5 @@ While BladeOne compiled is :
 
 ## Conclusion.
 
-Twig allows more features than BladeOne, but it sacrifices the performance.  BladeOne generates practically vanilla code, while Twig generates a class.
+Twig allows more features than BladeOne, but it sacrifices the performance.  BladeOne generates practically vanilla code, while Twig generates a class.   While both libraries do the same but using a different strategy.
 
