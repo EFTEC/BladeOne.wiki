@@ -6,7 +6,9 @@
 | Twig     | 3734ms          | 2564kb            | 123                 | 3604ms      | 2327kb             |
 
 What was tested?.  It was tested two features (that are the most used):   It was tested with an array with 
-1000 elements and tested many times.
+10k elements and tested many times.
+
+Versions used:
 
 ```json
     "require": {
@@ -15,8 +17,10 @@ What was tested?.  It was tested two features (that are the most used):   It was
     },
 ```
 
-Twig ran with auto_reload=false;  
-BladeOne ran with BladeOne::MODE_AUTO;   
+Twig ran with auto_reload=false;  (default value and fast)
+BladeOne ran with BladeOne::MODE_AUTO;   (default value and fast but its not the fastest).
+
+Tested on PHP 7.4, Windows 64 bits, and SSD.
 
 > Note: In my testing machine, I can run 150 concurrents calls in less than a second, so commonly the performance is acceptable for both cases.
 
@@ -141,7 +145,6 @@ While BladeOne compiled is :
 
 ## Conclusion.
 
-Twig allows more features than BladeOne, but it sacrifices the performance.   
-BladeOne generates practically vanilla code, while Twig generates a class.    
-While both libraries do the same but they are using different strategies.    
+Twig allows more features than BladeOne, but it sacrifices the performance.  BladeOne generates practically vanilla code, while Twig generates a class.    
+While both libraries do the same but they use different strategies.
 
