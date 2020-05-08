@@ -1,4 +1,4 @@
-# Comparison with Twig
+# Comparison with Twig (May 2020)
 
 |          | First Time Time | First Time Memory | Overhead First Time | Second Time | Second Time Memory |
 |----------|-----------------|-------------------|---------------------|-------------|--------------------|
@@ -7,6 +7,13 @@
 
 What was tested?.  It was tested two features (that are the most used):   It was tested with an array with 
 1000 elements and tested many times.
+
+```json
+    "require": {
+        "twig/twig": "^3.0.3",
+        "eftec/bladeone": "^3.44"
+    },
+```
 
 Twig ran with auto_reload=false;  
 BladeOne ran with BladeOne::MODE_AUTO;   
