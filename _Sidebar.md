@@ -10,7 +10,7 @@
 * [Methods of the class](https://github.com/EFTEC/BladeOne/wiki/Methods-of-the-class)   
 * [Extending the class](https://github.com/EFTEC/BladeOne/wiki/Extending-the-class)   
 * [Differences between Blade and BladeOne](https://github.com/EFTEC/BladeOne/wiki/Differences-between-Blade-and-BladeOne)   
-* [Comparision with Twig](https://github.com/EFTEC/BladeOne/wiki/Comparison-with-Twig)
+* [Comparision with Twig (May-2020)](https://github.com/EFTEC/BladeOne/wiki/Comparison-with-Twig)
 * [Changelog](https://github.com/EFTEC/BladeOne/wiki/Changelog)   
 * [Changes between 2.x and 3.0 and TODO](https://github.com/EFTEC/BladeOne/wiki/Changes-between-2.x-and-3.0-and-TODO)   
 * [Code Protection (Sourceguardian and similars)](https://github.com/EFTEC/BladeOne/wiki/Code-Protection-(Sourceguardian-and-similars))   
