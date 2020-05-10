@@ -184,6 +184,11 @@ class BladeOne_Adapter implements Yaf_View_Interface
 .....📁views     
 
 
+# Note:
+
+You could find extra information at
+
+https://github.com/EFTEC/BladeOne/issues/72#issuecomment-626328615
 
 
 
