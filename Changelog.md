@@ -1,5 +1,7 @@
 ## Version
 
+- 3.44.1    
+   * if the view file is not found then it shows the full path.  
 - 2020-05-08 3.44   
    * **It is important:**  The tags {{ }} and @foreach are heavily optimized.
    * {{$variable}} will fail if $variable is an array or object. Previously, it was turned into a json_encode.  Why it was changed?  Because it affected the performance.   Solution: You could use @json() or @dump()
