@@ -1,5 +1,7 @@
 ## Version
 
+- 3.44.2
+  * Fixed a bug in @foreach and $loop->last. Now it returns the correct value.  
 - 3.44.1    
    * if the view file is not found then it shows the full path.  
 - 2020-05-08 3.44   
