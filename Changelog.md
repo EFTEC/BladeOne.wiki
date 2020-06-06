@@ -1,5 +1,13 @@
 ## Version
 
+- 3.45.1 2020-06-06
+  * Fixed a small bug with the method **wildCardComparison()** used by the evaluation of **composer()**. Now, this example works:  
+
+```php
+   $this->composer('*',...); // it is executed for all pages.
+```
+
+
 - 3.45 2020-06-06  
   * The argument **$view** of the method **run()** is now optional. It allows us to work fluently.
   * The method **run()** resets the internal variables once the view is executed.
