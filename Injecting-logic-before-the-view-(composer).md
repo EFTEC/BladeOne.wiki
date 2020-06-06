@@ -9,7 +9,7 @@ For example, let's say the next view (**pages/example.blade.php**)
 It needs to show the **user** each time it is called.
 
 ## Normal method
-We could send the **user** defining it explicitly.
+We could send the **user** defining it **explicitly**.
 
 ```php
 $blade=new BladeOne();
@@ -71,17 +71,20 @@ $blade->composer('pages.example','namespace\SomeClass');
 echo $blade->run('pages.example');
 ```
 
-## But what is the functionality of **composer()**?
+## But what is the functionality of **composer()** anyways 🤷‍♀️?
 
-The goal of the method composer() is to avoid forgetting to sets variables and we could sets for more than one page.
+> tl/dr: if you need to send common values to many views, then this functionality is for you.
 
-* Composer allows defining more than one page at the same time.
+
+The goal of the method composer() is to avoid forgetting to sends variables to the view, so we could define it **implicitly** and for many pages at once.
+
+* 1) Composer allows defining more than one page at the same time.
 
 ```php
 $blade->composer(['pages.example','pages.example2'],'namespace\SomeClass');
 ```
 
-* Composer allows using wildcards (*)
+* 2) Composer allows using wildcards (*) to sets a functionality for more than one page at once.
 
 > The wildcard symbol only could be defined at the start, end, or both.
 
