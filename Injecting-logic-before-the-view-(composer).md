@@ -1,5 +1,10 @@
 It is possible to inject a logic just before the view is called or executed.
 
+## Example code 
+[https://github.com/EFTEC/BladeOne/blob/master/examples/example_composer.php](https://github.com/EFTEC/BladeOne/blob/master/examples/example_composer.php)
+
+## Definition
+
 For example, let's say the next view (**pages/example.blade.php**)
 
 ```php
