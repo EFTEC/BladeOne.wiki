@@ -1,12 +1,12 @@
 ## Version
 
-- 3.45 
-  * The argument $view of the method run() is now optional. It allows us to work fluently.
-  * The method run() resets the internal variables once the view is executed.
-  * The method shared() now allows sets an array.  Also, this method works fluently.
-  * Added the method setView() to define the view fluently.
-  * Added the method composer() to define logic before the view is called.   
-  * Added the method with() that is a wrapper of shared()   
+- 3.45 2020-06-06  
+  * The argument **$view** of the method **run()** is now optional. It allows us to work fluently.
+  * The method **run()** resets the internal variables once the view is executed.
+  * The method **shared()** now allows sets an array.  Also, this method works fluently.
+  * Added the method **setView()** to define the view fluently.
+  * Added the method **composer()** to define logic before the view is called.   
+  * Added the method **with()** that is a wrapper of **shared()**.   
 - 3.44.3
 - 3.44.2
   * Fixed a bug in @foreach and $loop->last. Now it returns the correct value.  
