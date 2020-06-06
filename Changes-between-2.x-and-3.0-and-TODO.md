@@ -20,6 +20,7 @@
 Some features are missing because they are new, or they lack documentation or they are specific to Laravel (then, they are useless without it)
 
 - Laravel's own commands. Reason: This library is free of Laravel
+- View Creators are not defined.
 - ~~Custom if. Reason: It is dangerous and odds.~~ DONE
 - blade extension Reason: Extensions (that is part of the code, not in the template) is managed differently on BladeOne.
 - ~~@php. Pending. I'm not so sure to implement this one. If you are using this one, then you are doing it wrong.~~ DONE
