@@ -51,7 +51,7 @@ We could add extra arguments to each method using the symbol ':', followed by th
 
 It is also possible to stack methods
 
-> Syntax: **[value]** | **[method #1] | **[method #2]** ....   Where **Method #1** is executed initially (using value as argument), then **Method #2**
+> Syntax: **[value]** | **[method #1]** | **[method #2]** ....   Where **Method #1** is executed initially (using value as argument), then **Method #2**
 
 
 ## Using or Adding new Methods
