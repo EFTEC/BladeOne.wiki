@@ -30,6 +30,15 @@ We could also add arguments and chain methods.
 ```php
  {{$name | strtoupper | substr:0,5}} // substr(strtoupper($name),0,5)
 ```
+
+> Note: This functionality considers the symbol pipes | to separate the methods. It is possible to escape the pipe by using \|   
+> Note: The system does not consider quotes or double quotes to find the piles |, so:   
+
+```php
+{{ 'value|value2' | strtoupper) }} // Will not work as expected
+```
+
+
 ## Arguments
 
 We could add extra arguments to the method.  
