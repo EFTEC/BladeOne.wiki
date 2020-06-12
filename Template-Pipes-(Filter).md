@@ -1,7 +1,6 @@
 # Template Pipes (Filter)
 
-This library Permits to add small a filter to the results but by default, this functionality is disabled.  
-To enable the pipes (filter), we must set the field "$pipeEnable" to true (by default this value is false)  
+This library Permits to add a filter (conversion) to the results. By default this functionality is disabled, to enable the pipes (filter), we must set the field "$pipeEnable" to true (by default this value is false)  
 
 ```php
 $blade=new BladeOne();
