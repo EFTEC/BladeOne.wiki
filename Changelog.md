@@ -1,5 +1,10 @@
 ## Version
 
+- 3.46 2020-06-12
+  * Added pipes (optional). https://github.com/EFTEC/BladeOne/wiki/Template-Pipes-(Filter)
+  * Added field $this->pipeEnable; (by default is false) to enable the pipes.
+  * Added method $this-format() to be used altogether with pipes.
+
 - 3.45.1 2020-06-06
   * Fixed a small bug with the method **wildCardComparison()** used by the evaluation of **composer()**. Now, this example works:  
 
