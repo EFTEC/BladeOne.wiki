@@ -37,6 +37,10 @@ We could also add arguments and chain methods.
 {{ 'value|value2' | strtoupper) }} // Will not work as expected
 ```
 
+## Examples
+
+https://github.com/EFTEC/BladeOne/blob/master/examples/test_pipe.php
+
 ## Arguments
 
 We could add extra arguments to each method using the symbol ':', followed by the argument(s).  
