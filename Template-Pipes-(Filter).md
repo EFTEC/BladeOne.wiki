@@ -1,8 +1,7 @@
 # Template Pipes (Filter)
 
-Optionally, this library allows us to add a filter to the result.
-
-To enable the piles (filter), we must set the field "$pipeEnable" to true (by default this value is false)
+This library Permits to add small a filter to the results but by default, this functionality is disabled.  
+To enable the pipes (filter), we must set the field "$pipeEnable" to true (by default this value is false)  
 
 ```php
 $blade=new BladeOne();
@@ -19,7 +18,7 @@ Our view could look like:
 ```
 What if we want to show the name in uppercase?.
 
-We could do in our code $name=strtoupper('Jack Sparrow') but we also could do (remember to enable pipe)
+We could do in our code $name=strtoupper('Jack Sparrow'). With Pipes, we could do the same as follow:
 
 ```php
  {{$name | strtoupper}} // strtoupper($name)
@@ -38,10 +37,9 @@ We could also add arguments and chain methods.
 {{ 'value|value2' | strtoupper) }} // Will not work as expected
 ```
 
-
 ## Arguments
 
-We could add extra arguments to the method.  
+We could add extra arguments to each method using the symbol ':', followed by the argument(s).  
 
 > Syntax without arguments:  **[method name]**   
 > Syntax with arguments:  **[method name]**:**[argument2]**,**[argument3]**,...  // The first argument is added automatically.
@@ -54,6 +52,13 @@ It is also possible to stack methods
 
 
 ## Using or Adding new Methods
+
+### Build-in function.
+
+| Function | Description | Example |
+|-|-|-|
+| format | Format a DateTime or a string/number.<br>If the input is DateTime then it uses DateTime->Format.<br>Otherwise, it uses sprintf | $date \| format:'y/m/d'<br>$number \| format:'%08.4f' |
+| dump| It var_dump a variable | $var \| dump |
 
 ### Using or Adding global functions
 
