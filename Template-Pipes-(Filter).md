@@ -1,0 +1,103 @@
+# Template Pipes (Filter)
+
+Optionally, this library allows us to add a filter to the result.
+
+To enable the piles (filter), we must set the field "$pipeEnable" to true (by default this value is false)
+
+```php
+$blade=new BladeOne();
+$blade->pipeEnable=true;
+```
+## What is a pipe (filter)?
+
+Let's say we have the next value $name='Jack Sparrow' 
+
+Our view could look like:
+
+```php
+ {{$name}}  or {!! $name !!}
+```
+What if we want to show the name in uppercase?.
+
+We could do in our code $name=strtoupper('Jack Sparrow') but we also could do (remember to enable pipe)
+
+```php
+ {{$name | strtoupper}} // strtoupper($name)
+```
+
+We could also add arguments and chain methods.
+
+```php
+ {{$name | strtoupper | substr:0,5}} // substr(strtoupper($name),0,5)
+```
+## Arguments
+
+We could add extra arguments to the method.  
+
+> Syntax without arguments:  **[method name]**   
+> Syntax with arguments:  **[method name]**:**[argument2]**,**[argument3]**,...  // The first argument is added automatically.
+
+## Stacking
+
+It is also possible to stack methods
+
+> Syntax: **[value]** | **[method #1] | **[method #2]** ....   Where **Method #1** is executed initially (using value as argument), then **Method #2**
+
+
+## Using or Adding new Methods
+
+### Using or Adding global functions
+
+We could use all global function (strtoupper(),strtolower(),round(),etc.). It includes user defined functions, if they meet the next requirements:
+
+* They must be defined in the root namespace or it must set the namespace.
+* The first argument must be the value to pass (or zero arguments). For example, we couldn't use str_replace directly. 
+* The function must not exist inside BladeOne, or it's extensions because it has precedence.
+* The function must not exist as a directive, because it has precedence.
+
+```php
+function method2($arg=null) {
+    return 'it is the method 2 '.$arg;
+}
+```
+
+View:
+```php
+ {{$name | strlen }} // strlen($name)
+ {{$name | method2}} // method2($name)
+```
+
+### Adding via Directive
+
+We could define a new function as a directive
+
+```php
+$methodOne = static function ($arg=null) {
+    echo 'It is the method 1 '.$arg;
+};
+$blade->directive('method1', $methodOne);
+```
+
+View: 
+```php
+ {{$name | method1 }}
+```
+
+### Adding via Method
+
+We could use a method defined in our BladeOne, or in its extensions via inheritance or traits. **The method must be public**.
+
+View:
+```php
+ {{$name | dump }} // $this->dump($name);
+```
+
+
+
+
+
+
+
+
+
+
