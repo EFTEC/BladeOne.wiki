@@ -1,5 +1,8 @@
 ## Version
 
+- 3.46.1 2020-6-16
+  * Fix: The method BladeOne::setbaseurl() could generate a warning if the client does not set the server.
+
 - 3.46 2020-06-12
   * Added pipes (optional). https://github.com/EFTEC/BladeOne/wiki/Template-Pipes-(Filter)
   * Added field $this->pipeEnable; (by default is false) to enable the pipes.
