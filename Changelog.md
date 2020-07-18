@@ -1,5 +1,7 @@
 ## Version
 
+*  3.46.2 2020-7-18 
+  *  Some performance tune. @$var is 10% less efficient than isset($var) ? $var : null    
 - 3.46.1 2020-6-16
   * Fix: The method BladeOne::setbaseurl() could generate a warning if the client does not set the server.
 
