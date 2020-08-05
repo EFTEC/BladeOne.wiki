@@ -1,5 +1,6 @@
 ## Version
 
+*  3.46.3 method composer() works with the main template and the extended template.    
 *  3.46.2 2020-7-18    
    *  Some performance tune. @$var is x10 less efficient than isset($var) ? $var : null    
 - 3.46.1 2020-6-16
