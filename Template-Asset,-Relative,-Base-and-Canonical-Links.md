@@ -134,15 +134,25 @@ $obj->setBaseUrl("https://www.example.com/urlbase/"); // with or without trail s
 
 ### @base
 
-It display the HTML "base" tag using the current base url.
+Another alternative to working with relative path is to use the HTML "base" tag.   This BladeOne Tag (@base) displays the HTML "base" tag using the current base URL.
 
-In our template, we could render the base URL. Example:
+In our code
+
+```php
+$obj->setBaseUrl("https://www.example.com/urlbase"); 
+```
+
+And in our template
 
 ```php
 <head>
 @base
 </head>
+<body>
+<img src='img/resource.jpg' /> <!-- equivalent to https://www.example.com/urlbase/img/resources.jpg -->
+</body>
 ```
+
 
 
 
@@ -150,7 +160,7 @@ In our template, we could render the base URL. Example:
 
 Sometimes we have two different URLs for the same page. Example  **domain.dom/product/red** and **domain.dom/product/25**.  
 
-For SEO purpose, the system could punish one of those pages or both (because it contains duplicated information).
+For SEO purposes, the system could punish one of those pages or both (because it contains duplicated information).
 
 To avoid it, we could set a canonical URL as follow.
 
@@ -176,8 +186,8 @@ And in our template (usually inside the head of the html)
 
 ### setBaseUrl($url)
 
-It sets the base url and it also calculates the relative path.<br>
-The base url defines the "root" of the project, not always the level of the domain but it could be
+It sets the base URL and it also calculates the relative path.<br>
+The base URL defines the "root" of the project, not always the level of the domain but it could be
 any folder.<br>
 This value is used to calculate the relativity of the resources but it is also used to set the domain.<br>
 <b>Note:</b> The trailing slash is removed automatically if it's present.<br>
