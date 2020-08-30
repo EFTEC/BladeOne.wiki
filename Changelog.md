@@ -5,6 +5,7 @@
     * new method getCurrentUrlCalculated() and setCurrentUrlCalculated()  
     * new method getCurrentUrl() and setCurrentUrl()  
     * new method setCanonicalUrl() and getCanonicalUrl()  
+    * new tag @canonical
 *  3.46.3 method composer() works with the main template and the extended template.    
 *  3.46.2 2020-7-18    
    *  Some performance tune. @$var is x10 less efficient than isset($var) ? $var : null    
