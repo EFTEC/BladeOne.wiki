@@ -38,7 +38,7 @@ You can call the component using the tag @component, and passing the variables a
 * $slot corresponds to the content: "<strong>Whoops!</strong> Something went wrong! (the code is right btw)"
 
 
-### Calling the component slot
+### Calling the component using the tag slot
 
 📄 **TestComponent/component.blade.php**
 
