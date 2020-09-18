@@ -2,6 +2,14 @@
 
 It is a reusable visual object that could be used many times and it could even call itself.
 
+| Tag                      | Description                                                  | Example                                               |
+| ------------------------ | ------------------------------------------------------------ | ----------------------------------------------------- |
+| @component/@endcomponent | Call a component.<br />Optionally, it allows to pass arguments | @component("aaa.bbb",[$a=>1,$b=2])<br />@endcomponent |
+| @slot/@endslot           | Pass part of the code as a variable                          | @slot("myslot") <br />--some content--<br />@endslot  |
+| $slot                    | It is a special variable                                     | $slot                                                 |
+
+
+
 ### Creating a component
 
 📄 TestComponent/alert.blade.php
@@ -44,4 +52,3 @@ You can also use the tag **@slot** to pass values to the component.
     <strong>Whoops!</strong> Something went wrong! (the code is right btw)
 @endcomponent
 ```
-
