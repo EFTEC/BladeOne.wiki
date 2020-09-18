@@ -1,6 +1,6 @@
 # Template Pipes (Filter)
 
-This library Permits to add a filter (conversion) to the results. By default this functionality is disabled, to enable the pipes (filter), we must set the field "$pipeEnable" to true (by default this value is false)  
+This library allows adding a filter (conversion or show default values) to the results. By default this functionality is disabled, to enable the pipes (filter), we must set the field "$pipeEnable" to true (by default this value is false)  
 
 ```php
 $blade=new BladeOne();
@@ -35,6 +35,18 @@ We could also add arguments and chain methods.
 ```php
 {{ 'value|value2' | strtoupper) }} // Will not work as expected
 ```
+
+## Default value
+
+Pipes also works to show a default value as follow $variable | "default value", where the default value must be a number, an array, or a literal (starting with " or ')
+
+```php
+{!! $name2 | "default"  !!} <!-- if $name2 is undefined, then it shows "default" -->
+{!! $name2 | 'default'  !!} <!-- if $name2 is undefined, then it shows "default" -->
+{!! $name2 | $othername  !!} <!-- if $name2 is undefined, then it shows the value of $othername -->
+{!! $name2 | 555 !!} <!-- if $name2 is undefined, then it shows 555 -->
+```
+
 
 ## Examples
 
