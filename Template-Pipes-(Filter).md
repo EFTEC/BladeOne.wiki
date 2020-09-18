@@ -40,7 +40,7 @@ We could also add arguments and chain methods.
 
 Pipes also works to show a default value as follow $variable | "default value", where the default value must be a number, an array, or a literal (starting with " or ')
 
-```php
+```html
 {!! $name2 | "default"  !!} <!-- if $name2 is undefined, then it shows "default" -->
 {!! $name2 | 'default'  !!} <!-- if $name2 is undefined, then it shows "default" -->
 {!! $name2 | $othername  !!} <!-- if $name2 is undefined, then it shows the value of $othername -->
