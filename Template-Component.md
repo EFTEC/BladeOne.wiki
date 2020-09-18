@@ -8,6 +8,9 @@ It is a reusable visual object that could be used many times and it could even c
 | @slot/@endslot           | Pass part of the code as a variable                          | @slot("myslot") <br />--some content--<br />@endslot  |
 | $slot                    | It is a special variable                                     | $slot                                                 |
 
+You can find the example in
+
+[https://github.com/EFTEC/BladeOne/blob/master/examples/testcomponent.php](https://github.com/EFTEC/BladeOne/blob/master/examples/testcomponent.php)
 
 
 ### Creating a component
