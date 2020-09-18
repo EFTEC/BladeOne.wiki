@@ -13,7 +13,7 @@ It is a reusable visual object that could be used many times and it could even c
 </div>
 ```
 
-* $slot is a special variable. It is used to show the content of the caller.
+* $slot is a special variable. It is used to show the content of the caller (excluding every content inside \@slot/\@endslot)
 
 ### Calling the component using variables
 
