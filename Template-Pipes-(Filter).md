@@ -38,7 +38,10 @@ We could also add arguments and chain methods.
 
 ## Default value
 
-Pipes also works to show a default value as follow $variable | "default value", where the default value must be a number, an array, or a literal (starting with " or ')
+Pipes also works to show a default value if the variable used is not defined. It is defined as follow 
+> $variable | default value
+
+Where the default value must be a number, an array, or a literal (starting with " or ')
 
 ```html
 {!! $name2 | "default"  !!} <!-- if $name2 is undefined, then it shows "default" -->
