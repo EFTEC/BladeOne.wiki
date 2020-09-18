@@ -2,6 +2,7 @@
 * [Template tags (views)](https://github.com/EFTEC/BladeOne/wiki/Template-tags)    
     * [Template variables](https://github.com/EFTEC/BladeOne/wiki/Template-variables)     
     * [Template inheritance](https://github.com/EFTEC/BladeOne/wiki/Template-inheritance)      
+    * [Template component](https://github.com/EFTEC/BladeOne/wiki/Template-Component)      
     * [Template stack](https://github.com/EFTEC/BladeOne/wiki/Template-stack)
     * [Template asset, relative, base, current and canonical links](https://github.com/EFTEC/BladeOne/wiki/Template-Asset,-Relative,-Base-and-Canonical-Links)
     * [Template calling methods](https://github.com/EFTEC/BladeOne/wiki/Template-calling-methods) 
