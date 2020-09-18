@@ -1,5 +1,9 @@
 ## Version
 
+*  3.47.1 2020-09-18
+    * pipes now allow us to define a default value  ($variable | "default").   
+    * Removed condition that it is not used.   
+    * The tag \@component backups and recover the arguments used.   
 *  3.47 2020-08-30   
     * new method getRelativePath()  
     * new method getCurrentUrlCalculated() and setCurrentUrlCalculated()  
