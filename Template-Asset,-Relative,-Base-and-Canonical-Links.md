@@ -3,7 +3,7 @@
 - [Different kind of URL](#different-kind-of-url)
 - [Asset Links](#asset-links)
   * [@asset](#-asset)
-  * [@resource](#-resource)
+  * [@relative](#-resource)
   * [@base](#-base)
 - [Canonical URL](#canonical-url)
 - [Methods](#methods)
@@ -19,7 +19,7 @@
 
 | Name          | Description                      | Methods                                              | Tag                    | Example                                                      |
 | ------------- | -------------------------------- | ---------------------------------------------------- | ---------------------- | ------------------------------------------------------------ |
-| Base URL      | The base of the project          | setBaseUrl,GetBaseUrl                                | @base,@asset,@resource | http://www.domain.dom/erp                                    |
+| Base URL      | The base of the project          | setBaseUrl,GetBaseUrl                                | @base,@asset,@relative | http://www.domain.dom/erp                                    |
 | Current URL   | The full current URL of our web. | setCurrentUrl,getCurrentUrl, getCurrentUrlCalculated |                        | http://www.domain.dom/erp/Product/20?filter=40<br />or<br />http://www.domain.dom/erp/Product/Volt20?filter=40&param=555 |
 | Canonical URL | The canonical URL of the webpage | setCanonicalUrl,getCanonicalUrl                      | @canonical             | http://www.domain.dom/erp/Product/Volt20                     |
 
@@ -116,12 +116,12 @@ $obj->setBaseUrl("https://www.example.com/urlbase/"); // with or without trail s
 > Security: Don't use the variables $SERVER['HTTP_HOST'] or $SERVER['SERVER_NAME'] unless the url is protected or the address is sanitized.
 
 
-### @resource
+### @relative
 
 It's similar to `@asset`. However, it uses a relative path.
 
 ```
-@resource('js/jquery.js')
+@relative('js/jquery.js')
 ```
 
 
