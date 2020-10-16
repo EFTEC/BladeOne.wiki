@@ -1,7 +1,9 @@
 ## Version
 
+*  3.47.3 2020-10-16
+    * Fixed a bug calling the method addAssetDict() when the asset dictionary is null and the argument is an array.    
 *  3.47.2 2020-09-25
-    * fixed @inject. It failed to remove the quotes. Now, it trims the result before remove the quotes. Also, the function is optimized.   
+    * fixed @inject. It failed to remove the quotes. Now, it trims the result before removing the quotes. Also, the function is optimized.   
 *  3.47.1 2020-09-18
     * pipes now allow us to define a default value  ($variable | "default").   
     * Removed condition that it is not used.   
