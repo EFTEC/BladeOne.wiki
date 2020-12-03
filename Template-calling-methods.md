@@ -15,7 +15,7 @@
 </div>
 ```
 
-By default, BladeOne creates a new instance of the class `'variable name'` inside `'namespace'` with the parameterless constructor.
+By default, BladeOne creates a new instance of the class `'variable name'` inside `'namespace'` with a parameter-less constructor.
 
 To override the logic used to resolve injected classes, pass a function to `setInjectResolver`.
 
