@@ -1,5 +1,7 @@
 ## Version
 
+*  3.48 2021-01-03
+   * Fixed @component. See example at https://github.com/EFTEC/BladeOne/blob/master/examples/testcomponent.php  
 *  3.47.3 2020-10-16
     * Fixed a bug calling the method addAssetDict() when the asset dictionary is null and the argument is an array.    
 *  3.47.2 2020-09-25
