@@ -23,6 +23,8 @@ Note :(*) This feature is in the original documentation but it's not implemented
 |---|---|
 |@include('folder.template')|Include a template|
 |@include('folder.template',['some' => 'data'])|Include a template with new variables|
+|@includeif('folder.template')|Include a template only if it exists|
+|@includefast('folder.template')|Include a template (at compile time)|
 |@each('view.name', $array, 'variable')|Includes a template for each element of the array|
 Note: Templates called folder.template is equals to folder/template
 
