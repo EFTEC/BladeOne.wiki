@@ -40,11 +40,38 @@ You could include a template as follow:
     </form>
 </div>
 ```
-
 You could also pass parameters to the template
 ```html
 @include('view.name', ['some' => 'data'])
 ```
+
+#### Scope of the arguments of @include
+
+By default, every argument used in a include is kept globally.  For example:
+
+```html
+@include("template",['a1'=>'hello']) <!-- a1 is equals to hello -->
+@include("template",['b1'=>'world']) <!-- a1 is equals to hello, b1 is equals to world-->
+<!-- a1 is equals to hello, b1 is equals to world-->
+```
+
+However, it is possible to limit the life of the arguments by setting the field **$includeScope** as true.
+
+
+```php
+$blade=new BladeOne();
+$blade->includeScope=true;
+```
+
+```html
+@include("template",['a1'=>'hello']) <!-- a1 is equals to hello -->
+@include("template",['b1'=>'world']) <!-- a1 is not defined, b1 is equals to world-->
+<!-- both a1 and b1 are not defined -->
+```
+
+You can see an example of it in [/examples/testinclude_scope.php](https://github.com/EFTEC/BladeOne/blob/master/examples/testinclude_scope.php)
+
+
 ### @includeif
 
 Additionally, if the template doesn't exist then it will fail. You could avoid it by using includeif
