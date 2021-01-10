@@ -29,7 +29,9 @@ Note :(*) This feature is in the original documentation but it's not implemented
 Note: Templates called folder.template is equals to folder/template
 
 ### @include
-It includes a template
+It includes a new template inside our template.
+
+Example: [/examples/testinclude.php](https://github.com/EFTEC/BladeOne/blob/master/examples/testinclude.php)   
 
 You could include a template as follow:
 ```html
@@ -69,7 +71,7 @@ $blade->includeScope=true;
 <!-- both a1 and b1 are not defined -->
 ```
 
-You can see an example of it in [https://github.com/EFTEC/BladeOne/blob/master/examples/testinclude_scope.php](/examples/testinclude_scope.php)
+You can see an example of it in [/examples/testinclude_scope.php](https://github.com/EFTEC/BladeOne/blob/master/examples/testinclude_scope.php)
 
 
 ### @includeif
