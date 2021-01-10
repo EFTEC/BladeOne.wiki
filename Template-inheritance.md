@@ -91,9 +91,12 @@ Additionally, if the template doesn't exist, then it will fail. You could avoid 
 @includefast('view.name')
 ```
 
->This template runs at compile-time, so it doesn't work with runtime features such as @if() @includefast() @endif()
+> This template runs at compile-time, so it could not work with runtime features. For example:
+> @if() @includefast() @endif()   
+> Technically the template is included regardless of the condition of the if. However, it could not be rendered, depending on the condition of the if.  
 
-### aliasing include
+
+### Alias of include
 
 Laravel's blade allows creating aliasing include. Laravel calls this method "include()". However, PHP 5.x doesn't allow to use
 the name "include()" so in this library is called "**addInclude()**". 
