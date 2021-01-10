@@ -1,5 +1,7 @@
 ## Version
 
+*  3.49 2021-01-10 
+   *  Added field $includeScope (see wiki about Template-inheritance)  
 *  3.48 2021-01-03
    * Fixed @component. See example at https://github.com/EFTEC/BladeOne/blob/master/examples/testcomponent.php  
 *  3.47.3 2020-10-16
