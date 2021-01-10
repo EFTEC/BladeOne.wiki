@@ -1,6 +1,9 @@
 ## Template Inheritance
 
 There are several ways to merge templates. One of them is to define a section/extend templates and the other is using includes that works similarly to PHP's include.
+Also, there are even other ways to do the job, such as creating components or even extending the templates via code.   
+
+## Using section/extend
 
 ### In the master page (layout)
 |Tag|Note|
@@ -20,7 +23,7 @@ There are several ways to merge templates. One of them is to define a section/ex
 
 Note :(*) This feature is in the original document, but it's not implemented either is it required. Maybe it's an obsolete feature.
 
-## Sub Views
+## Using include
 |Tag|Note|
 |---|---|
 |@include('folder.template')|Include a template|
