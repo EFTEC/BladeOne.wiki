@@ -1,6 +1,6 @@
 ## Template Inheritance
 
-There are several ways to merge templates. One of them is to define a section/extend template and the other is using includes that works similarly to PHP's include.
+There are several ways to merge templates. One of them is to define a section/extend templates and the other is using includes that works similarly to PHP's include.
 
 ### In the master page (layout)
 |Tag|Note|
