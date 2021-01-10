@@ -1,5 +1,7 @@
 ## Template Inheritance
 
+There are several ways to merge templates. One of them is to define a section/extend template and the other is using includes that works similarly to PHP's include.
+
 ### In the master page (layout)
 |Tag|Note|
 |---|---|
@@ -16,7 +18,7 @@
 |@endsection|End a block of code|
 
 
-Note :(*) This feature is in the original documentation but it's not implemented either is it required. Maybe it's an obsolete feature.
+Note :(*) This feature is in the original document, but it's not implemented either is it required. Maybe it's an obsolete feature.
 
 ## Sub Views
 |Tag|Note|
@@ -26,7 +28,7 @@ Note :(*) This feature is in the original documentation but it's not implemented
 |@includeif('folder.template')|Include a template only if it exists|
 |@includefast('folder.template')|Include a template (at compile time)|
 |@each('view.name', $array, 'variable')|Includes a template for each element of the array|
-Note: Templates called folder.template is equals to folder/template
+Note: Templates called **folder.template** is equals to folder/template
 
 ### @include
 It includes a new template inside our template.
@@ -76,27 +78,27 @@ You can see an example of it in [/examples/testinclude_scope.php](https://github
 
 ### @includeif
 
-Additionally, if the template doesn't exist then it will fail. You could avoid it by using includeif
+Additionally, if the template doesn't exist, then it will fail. You could avoid it by using **includeif**.
 ```html
 @includeIf('view.name', ['some' => 'data'])
 ```
 ### @includefast
 
-`@Includefast` is similar to `@include`. However, it doesn't allow parameters because it merges the template in a big file (instead of relying on different files), so it must be fast at runtime by using more space on the hard disk versus less call to read a file.
+`@Includefast` is similar to `@include.` However, it doesn't allow parameters because it merges the template in a big file (instead of relying on different files), so it must be fast at runtime by using more space on the hard disk versus less call to read a file.
 
 
 ```html
 @includefast('view.name')
 ```
 
->This template runs at compile time, so it doesn't work with runtime features such as @if() @includefast() @endif()
+>This template runs at compile-time, so it doesn't work with runtime features such as @if() @includefast() @endif()
 
 ### aliasing include
 
-Laravel's blade allows to create aliasing include. Laravel calls this method "include()". However, PHP 5.x doesn't allow to use
+Laravel's blade allows creating aliasing include. Laravel calls this method "include()". However, PHP 5.x doesn't allow to use
 the name "include()" so in this library is called "**addInclude()**". 
 
-How it work?
+How does it work?
 
 If your BladeOne includes are stored in a sub-directory, you may wish to alias them for easier access. For example, imagine a BladeOne include that is stored at views/includes/input.blade.php with the following content:
 
@@ -104,7 +106,7 @@ If your BladeOne includes are stored in a sub-directory, you may wish to alias t
 
     <input type="{{ $type ?? 'text' }}">
 
-You may use the include method to alias the include from includes.input to input. 
+You may use the include method to alias the include from **includes.input** to input. 
 
     Blade->addInclude('includes.input', 'input');
 
