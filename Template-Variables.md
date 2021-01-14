@@ -37,6 +37,7 @@ It shows the name of the template
 @set($variable='2222')
 @set($variable=$othervar)
 @set($variable=$aa['aaa'])
+@set($variable=somefn('hi'))
 
 ```
 `@set($variable)` is equals to `@set($variable=$variable+1)`
