@@ -30,7 +30,7 @@ It shows the name of the template
 
 
 ## @set
-```
+```php
 @set($variable=[value])
 
 @set($variable=2000)
