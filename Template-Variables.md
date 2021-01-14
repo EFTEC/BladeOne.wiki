@@ -32,6 +32,12 @@ It shows the name of the template
 ## @set
 ```
 @set($variable=[value])
+
+@set($variable=2000)
+@set($variable='2222')
+@set($variable=$othervar)
+@set($variable=$aa['aaa'])
+
 ```
 `@set($variable)` is equals to `@set($variable=$variable+1)`
 - `$variable` defines the variable to add. If not value is defined and it adds +1 to a variable.
