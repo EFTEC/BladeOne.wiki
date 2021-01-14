@@ -30,6 +30,9 @@ It shows the name of the template
 
 
 ## @set
+
+It sets a variable inside the template.
+
 ```php
 @set($variable=[value])
 
