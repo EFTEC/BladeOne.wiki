@@ -1,5 +1,8 @@
 ## Version
 
+*  3.49.1 2021-01-14
+   * Fixed @set: @set($var=$aa['aaa']) it is converted incorrectly into $var=$aa[aaa] instead of $var=$aa['aaa']   
+   * The method compileString is now public (it is used for testing).
 *  3.49 2021-01-10 
    *  Added field $includeScope (see wiki about Template-inheritance)  
 *  3.48 2021-01-03
