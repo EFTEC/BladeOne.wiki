@@ -31,7 +31,7 @@ It shows the name of the template
 
 ## @set
 
-It sets a variable inside the template.   Technically, it could allow any PHP expression while it allows setting a value.
+It sets a variable inside the template.   Technically, it could allow any PHP expression.
 
 ```php
 @set($variable=[value])
