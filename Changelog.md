@@ -1,5 +1,7 @@
 ## Version
 
+* 3.50 2021-02-25
+   * Performance: Replaced file_exists() with is_file() and is_folder().
 *  3.49.1 2021-01-14
    * Fixed @set: @set($var=$aa['aaa']) it is converted incorrectly into $var=$aa[aaa] instead of $var=$aa['aaa']   
    * The method compileString is now public (it is used for testing).
