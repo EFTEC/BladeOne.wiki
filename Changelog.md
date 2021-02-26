@@ -1,5 +1,7 @@
 ## Version
 
+* 3.51 2021-02-26
+   * added field $compileCallbacks
 * 3.50 2021-02-25
    * Performance: Replaced file_exists() with is_file() and is_folder().
 *  3.49.1 2021-01-14
