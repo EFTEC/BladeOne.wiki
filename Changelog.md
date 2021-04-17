@@ -1,5 +1,8 @@
 ## Version
 
+* 3.52 2021-04-17
+   * Added $this->throwOnError that throw an exception on error (by default the value is false). However, a previous error that throws an exception still throws it.
+   * [internal] Almost every exception is derived to the method showError() instead of throwing directly.
 * 3.51 2021-02-26
    * added field $compileCallbacks
 * 3.50 2021-02-25
