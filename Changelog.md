@@ -1,5 +1,8 @@
 ## Version
 
+* 4.00 2021-09-24
+   * It drops support of PHP 5.6 and 7.0.  If you want support for PHP 5.6, then you can use the version 3.52 that it is still functional.
+   * The code is refactored to be compatible with PHP 7.1 and higher.
 * 3.52 2021-04-17
    * Added $this->throwOnError that throw an exception on error (by default the value is false). However, a previous error that throws an exception still throws it.
    * [internal] Almost every exception is derived to the method **showError()** instead of throwing directly.
