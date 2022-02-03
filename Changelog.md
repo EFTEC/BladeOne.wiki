@@ -1,7 +1,7 @@
 ## Version
 
 * 4.03 2022-02-03
-   * PHP 8.1 breaks a lot of things. I added a new couple of fix aimed at PHP 8.1
+   * PHP 8.1 breaks a lot of things. I added a new couple of fixes aimed at PHP 8.1
 * 4.02 2021-12-15
    * Added CLI, so you can clean the compile folder and check the validation of the folders.
 * 4.01 
