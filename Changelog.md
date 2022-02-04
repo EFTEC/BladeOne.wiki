@@ -1,5 +1,10 @@
 ## Version
 
+* 4.04 2022-02-04
+   * Elevating compatibility level to PHP >=7.2.5.  Why?  I am pairing the compatibility with Composer (Composer 2.2 requires PHP 7.2.5).  PHP 7.2 is not supported officially but I will support it for a couple of years more.  Older versions of BladeOne will still support PHP <7.2
+   * Type hinting. The "new versions" (since PHP 7.1) of PHP include type hinting in the arguments and in the value returned by a method. However, it affects the performance (type hinting validates values).  I add type hinting for return values but I can't add type hinting for the arguments without affecting the performance.  Instead, I will stay with PHPDOCS.   I must remark this library aims for performance.   
+   * CodeSniffer is out. I use PHPStorm and it does a better job without impacting the performance.  Also, this code wasn't compatible with CodeSniffer, for example, the method compile_e() that sadly, I can't change its name.
+   * A lot of cleanups.  However, it didn't change the logic of any method.
 * 4.03 2022-02-03
    * PHP 8.1 breaks a lot of things with different libraries, including when the parameters are NULL. I added a new couple of fixes aimed at PHP 8.1
    * Updated dependency for PHPUnit 7.5.20
