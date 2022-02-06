@@ -1,5 +1,7 @@
 ## Version
-
+* 4.04.1 
+  * PR #148
+  * Added more unit testing.
 * 4.04 2022-02-04
    * Elevating compatibility level to PHP >=7.2.5.  Why?  I am pairing the compatibility with Composer (Composer 2.2 requires PHP 7.2.5).  PHP 7.2 is not supported officially but I will support it for a couple of years more.  Older versions of BladeOne will still support PHP <7.2
    * Type hinting. The "new versions" (since PHP 7.1) of PHP include type hinting in the arguments and in the value returned by a method. However, it affects the performance (type hinting validates values).  I add type hinting for return values but I can't add type hinting for the arguments without affecting the performance.  Instead, I will stay with PHPDOCS.   I must remark this library aims for performance.   
