@@ -1,4 +1,7 @@
 ## Version
+* 4.04.2
+  * fix method wrapPHP(), if $input is null then it raises a deprecated warning.
+  * fix method parseArgs(), it raises a deprecated when the argument is a text with a single space.
 * 4.04.1 
   * PR #148
   * Added more unit testing.
