@@ -1,4 +1,9 @@
 ## Version
+* 4.05
+  * Modified method getCompiledFile() to allow to set the name of the compiled file to no-change, encrypted with sha1 or encrypted with md5. **It does not change the current behavior of the library**.
+  * Added the method setCompileTypeFileName() so you can set how the name of the compiled file will be generated.
+  * Added the method getCompileTypeFileName()  
+  * All private methods were changed to "protected".
 * 4.04.2
   * fix method wrapPHP(), if $input is null then it raises a deprecated warning.
   * fix method parseArgs(), it raises a deprecated when the argument is a text with a single space.
