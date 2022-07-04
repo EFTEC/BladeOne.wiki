@@ -1,4 +1,8 @@
 ## Version
+* 4.05.4
+  * Solved a problem when a comment includes the word "@foreach".  It could present other problems with other directives but it is the fix for now.
+  * Solved a fix when the argument of e() is a number.
+  * Simplified the expression regular that validates an IP
 * 4.05
   * Modified method getCompiledFile() to allow to set the name of the compiled file to no-change, encrypted with sha1 or encrypted with md5. **It does not change the current behavior of the library**.
   * Added the method setCompileTypeFileName() so you can set how the name of the compiled file will be generated.
