@@ -1,4 +1,10 @@
 ## Version
+* 4.07.1
+   * pull 16
+* 4.07
+   * [optimization] A small optimization. The library does not check if the template folder is a directory or not, every time the file is compiled. No user intervention is required. It also doesn't create the compiles folder automatically, you can create it manually or using the cli.
+   * [cli] cli (command line interface) now is installed in the bin folder of vendor. (vendor/bin)
+   * [cli] cli now allows to the creation of the folders compilation and template (view).
 * 4.05.4
   * Solved a problem when a comment includes the word "@foreach".  It could present other problems with other directives but it is the fix for now.
   * Solved a fix when the argument of e() is a number.
