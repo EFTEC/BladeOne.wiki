@@ -1,4 +1,8 @@
 ## Version
+* 4.08.2
+  * Pulling the latest PR.
+  * And modifying the tests.
+  * Since this version was published as 4.8 instead of 4.7, so I keep it as 4.8
 * 4.07.1
    * pull 16
 * 4.07
