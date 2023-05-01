@@ -7,7 +7,7 @@
 |@pushonce('elem')|Add the next block to the push stack. It is only pushed once.|
 |endpushonce|End the pushonce block|
 |@stack('elem')|Show the stack|
-|@stack('elem*')|Show the stack that starts with the name "elem"|
+|@stack('elem*')|Show the stack that starts with the name "elem" (>=4.9)|
 
 ```html
 @push('scripts')
