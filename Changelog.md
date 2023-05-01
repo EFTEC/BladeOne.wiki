@@ -1,4 +1,5 @@
 ## Version
+* 4.09 #175 now @stack() allows to specify a wildcard at the end of the name, example @stack("name*") will show any stack that starts with "name".
 * 4.08.2
   * Pulling the latest PR.
   * And modifying the tests.
