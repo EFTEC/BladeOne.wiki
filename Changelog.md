@@ -1,4 +1,8 @@
 ## Version
+* 4.10 
+ * pulled a request pending.
+ * #185 changing exception -> throwable
+ * changed some phpdocs because Visual Studio PHP extension does not work with <pre></pre> tags, so moved to markdown tags.
 * 4.09 #175 now @stack() allows to specify a wildcard at the end of the name, example @stack("name*") will show any stack that starts with "name".
 * 4.08.2
   * Pulling the latest PR.
