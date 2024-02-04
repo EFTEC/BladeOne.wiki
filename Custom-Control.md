@@ -98,6 +98,7 @@ In the template:
 > Note: The template code for runtime control is written differently. The runtime version allows named arguments and they mustn't be separated by a comma.
 > runtime: @newtag(a1="20" a2="30")
 > compile: @newtag("20","30") or compile with arguments @newtag(a1="20" a2="30")
+> Note: if the argument hasn't a name @newtag("hello") instead of @newtag(name="hello"), then the value could be obtained numerically($args[0])
 
 ### Complete runtime code
 There are different methods to help us to interact with custom controls (runtime)
