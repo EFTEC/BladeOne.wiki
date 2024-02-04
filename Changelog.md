@@ -1,13 +1,27 @@
 ## Version
+* 4.11
+  * Added singleton, so it is possible to obtain the current instance (or create a default one) with BladeOne::$instance or BladeOne::getInstance()
+  * Added the next methods to control the stack (the stack is used together with runtime controls
+     * addControlStackChild
+     * addControlStackSibling
+     * closeControlStack
+     * closeControlStackParent
+     * lastControlStack
+     * parentControlStack
+     * clearControlStack
+   * With addMethod we could add a new method without extending the class or using strut
+   * New method clearMethods allows to clear the methods added with addMethod()
+   * **Runtime controls** are now available, so now it is possible to create new controls (tags) without much complexity. [https://github.com/EFTEC/BladeOne/wiki/Custom-Control](https://github.com/EFTEC/BladeOne/wiki/Custom-Control)
 * 4.10 
- * pulled a request pending.
- * #185 changing exception -> throwable
- * changed some phpdocs because Visual Studio PHP extension does not work with <pre></pre> tags, so moved to markdown tags.
-* 4.09 #175 now @stack() allows to specify a wildcard at the end of the name, example @stack("name*") will show any stack that starts with "name".
+  * pulled a request pending.
+  * #185 changing exception -> throwable
+  * changed some phpdocs because Visual Studio PHP extension does not work with < pre>< /pre> tags, so moved to markdown tags.
+* 4.09 
+  * #175 now @stack() allows to specify a wildcard at the end of the name, example @stack("name*") will show any stack that starts with "name".
 * 4.08.2
-  * Pulling the latest PR.
-  * And modifying the tests.
-  * Since this version was published as 4.8 instead of 4.7, so I keep it as 4.8
+   * Pulling the latest PR.
+   * And modifying the tests.
+   * Since this version was published as 4.8 instead of 4.7, so I keep it as 4.8
 * 4.07.1
    * pull 16
 * 4.07
