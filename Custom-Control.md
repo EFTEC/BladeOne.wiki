@@ -102,9 +102,12 @@ In the template:
 ### Complete runtime code
 There are different methods to help us to interact with custom controls (runtime)
 
-* $blade->addControlStack('controlname',$arguments) it stores the name and value of the control in a stack. If you want to get the values of control, then use it, otherwise you don't need to use it in all controls.
-* $blade->popControlStack() it gets the last control added to the stack and remove from the end of the list.
-* $blade->lastControlStack() it gets the last control added to the stack without removing. It is useful for to get the parent control
+* $blade->addControlStackChild('controlname',$arguments) it stores the name and value of the control in a stack. If you want to get the values of control, then use it, otherwise you don't need to use it in all controls. It also converts the new child to the current parent.
+* $blade->addControlStackSibling('controlname',$arguments) its equal to addControlStackChild but it adds the current control as a sibling of the latest control
+* $blade->closeControlStack() it gets the last control added to the stack and this method removes it from the end of the stack.
+* $blade->closeControlStack() it gets the last parent control added to the stack and this method removes it from the end of the stack.
+* $blade->lastControlStack() it gets the last control added to the stack without removing.
+* $blade->parentControlStack() it gets the current parent control
 * $blade->clearControlStack() it clears all the controls in the stack.
 
 For example, let's say we want to create a table with a row (or rows). The table contains the data while the row displays it.
@@ -119,29 +122,43 @@ row2:
 ```
 Code:
 ```php
-BladeOne::$instance->addMethod('runtime','table',function($args) { // @table(values=[1,2,3] alias='somealias')
-        //You can also use $this but it depends on the context.
-	$args=array_merge(['alias'=>'alias'],$args); // you could use array merge to set a default value.
-	BladeOne::$instance->addControlStack('runtimeTable',$args); // we store the current control in the stack.
+// it clears the previous methods created in different tests
+BladeOne::$instance->clearMethods();
+BladeOne::$instance->addMethod('runtime', 'table', function($args) {
+	// you could use array merge to set a default value, or use conditions, ternary operators, etc.
+	$args = array_merge(['alias' => 'alias'], $args); 
+	// we store the current control in the stack, and we turn @table as the current parent
+	BladeOne::$instance->addControlStackChild('table', $args); 
 	return '<ul>';
 });
-BladeOne::$instance->addMethod('runtime','endtable',function($args) { // @endtable()
-	BladeOne::$instance->popControlStack(); // it removes the control @table and closes the tag.
+BladeOne::$instance->addMethod('runtime', 'endtable', function($args) {
+	// it gets the last control, parent or child
+	$latest=BladeOne::$instance->lastControlStack();
+	// optionally you can add a validator and validate if the previous tag is the correnct
+	if($latest['name']!=='table') { 
+		// it shows an error and throw an exception
+		BladeOne::$instance->showError('@endtable', 'Missing @table',true,true);
+	}
+	BladeOne::$instance->closeControlStackParent(); // it closes the parent (@table)
 	return '</ul>';
 });
-BladeOne::$instance->addMethod('runtime','row',function() { // @row() this method uses another template to generate the code.
-	$parent=BladeOne::$instance->lastControlStack()['args']; // getting the values of the parent control (@table) using the stack
-	$result='';
-	foreach($parent['values'] as $v) {
-		$result.=BladeOne::$instance->runChild('auto.test2_control',[$parent['alias']=>$v]);
+BladeOne::$instance->addMethod('runtime', 'row', function() {
+	// getting the values of the parent control (@table) using the stack
+	// note: we don't need to add a child everytime a new control is added, its optional
+	$parent = BladeOne::$instance->parentControlStack()['args']; 
+	$result = '';
+	foreach ($parent['values'] as $v) {
+		$result .= BladeOne::$instance->runChild('auto.test2_control', [$parent['alias'] => $v]);
 	}
 	return $result;
 });
-BladeOne::$instance->addMethod('runtime','row2',function() { // @row2() This method is more simple, instead of calling a new template, it generates the code directly.
-	$parent=BladeOne::$instance->lastControlStack()['args']; // getting the values of the parent control using the stack
-	$result='';
-	foreach($parent['values'] as $v) {
-		$result.="<li>$v</li>\n";
+BladeOne::$instance->addMethod('runtime', 'row2', function() {
+	// getting the values of the parent control (@table) using the stack
+	// note: we don't need to add a child everytime a new control is added, its optional
+	$parent = BladeOne::$instance->parentControlStack()['args']; 
+	$result = '';
+	foreach ($parent['values'] as $v) {
+		$result .= "<li>$v</li>\n";
 	}
 	return $result;
 });
