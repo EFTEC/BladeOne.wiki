@@ -52,7 +52,7 @@ In the template:
 If you don't want to extend the class, then you can add a new method using the next way:
 ```php
 // blade is an instance of BladeOne.
-BladeOne::$instance->$this->blade->addMethod('compile','newtag',function($args) {
+BladeOne::$instance->addMethod('compile','newtag',function($args) {
       return BladeOne::$instance->wrapPHP("operation$expression",false,false); 
 });
 ```
@@ -81,7 +81,7 @@ Sometimes you want something more advanced. In this case, you can create a contr
 
 In the code:
 ```php
-BladeOne::$instance->$this->blade->addMethod('runtime','newtag',function(array $args) { // @newtag(a1="20" a2="30")
+BladeOne::$instance->addMethod('runtime','newtag',function(array $args) { // @newtag(a1="20" a2="30")
    return "method one ".$args['a1'].','.$args['a2'];
 });
 // or
