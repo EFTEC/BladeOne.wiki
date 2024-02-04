@@ -101,8 +101,14 @@ In the template:
 
 ### Complete runtime code
 There are different methods to help us to interact with custom controls (runtime)
+
+* $blade->addControlStack('controlname',$arguments) it stores the name and value of the control in a stack. If you want to get the values of control, then use it, otherwise you don't need to use it in all controls.
+* $blade->popControlStack() it gets the last control added to the stack and remove from the end of the list.
+* $blade->lastControlStack() it gets the last control added to the stack without removing. It is useful for to get the parent control
+* $blade->clearControlStack() it clears all the controls in the stack.
+
 For example, let's say we want to create a table with a row (or rows). The table contains the data while the row displays it.
-Template: (where countries is an array with names, and alias is the alias used in the row (the alias avoid to conflict with nested objects)
+Template: (where countries is an array with names, and alias is the alias used in the row (the alias avoids to conflict with nested objects)
 ```
 @table(values=$countries alias="alias")
 row:
