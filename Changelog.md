@@ -1,4 +1,9 @@
 ## Version
+* 4.13
+  * added @class, @style,@checked,@selected,@disabled,@readonly and @required.
+* 4.12
+  * Updating dependency to PHP 7.4. The extended support of PHP 7.2 ended 3 years ago.
+  * Adding more type "hinting" to the code.
 * 4.11
   * Added singleton, so it is possible to obtain the current instance (or create a default one) with BladeOne::$instance or BladeOne::getInstance()
   * Added the next methods to control the stack (the stack is used together with runtime controls
